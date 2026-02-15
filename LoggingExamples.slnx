@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="LoggingExamples.AppHost/LoggingExamples.AppHost.csproj" />
   <Project Path="ServiceDefaults/ServiceDefaults.csproj" />
+  <Project Path="WorkerService/WorkerService.csproj" />
 </Solution>
