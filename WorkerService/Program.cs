@@ -1,3 +1,4 @@
+using Serilog;
 using WorkerService;
 
 var builder = Host
@@ -5,6 +6,10 @@ var builder = Host
     .AddServiceDefaults();
 
 builder.Services.AddHostedService<Worker>();
+builder.Services.AddSerilog(configuration =>
+{
+    configuration.Enrich.FromLogContext();
+}, writeToProviders: true);
 
 var host = builder.Build();
 host.Run();
